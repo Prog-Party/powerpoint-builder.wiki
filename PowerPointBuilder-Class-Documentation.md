@@ -18,7 +18,7 @@ The `PowerPointBuilder` class provides functionality to build PowerPoint present
 
 Initializes a new instance of the `PowerPointBuilder` class. One of the parameters `filePath` or `stream` must be provided.
 
-### Parameters
+**Parameters**
 
 | Name     | Type          | Description                                                                                     |
 |----------|---------------|-------------------------------------------------------------------------------------------------|
