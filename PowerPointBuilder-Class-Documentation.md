@@ -1,10 +1,8 @@
-# PowerPointBuilder Class Documentation
-
 The `PowerPointBuilder` class provides functionality to build PowerPoint presentations programmatically. It allows developers to add slides, configure their content, and save the presentation to a file or stream. This class is designed for dynamic PowerPoint generation in .NET applications.
 
 ---
 
-## Table of Contents
+**Table of Contents**
 
 | Method Name                                                                 | Function                                                                                                                              |
 |-----------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
@@ -14,9 +12,9 @@ The `PowerPointBuilder` class provides functionality to build PowerPoint present
 
 ---
 
-## PowerPointBuilder Constructor
+# PowerPointBuilder Constructor
 
-### Summary
+**Summary**
 
 Initializes a new instance of the `PowerPointBuilder` class. One of the parameters `filePath` or `stream` must be provided.
 
@@ -27,7 +25,7 @@ Initializes a new instance of the `PowerPointBuilder` class. One of the paramete
 | filePath | `string?`     | The file path where the PowerPoint presentation will be saved.                                  |
 | stream   | `Stream?`     | The stream to write the PowerPoint presentation to.                                             |
 
-### Code Examples
+**Code Examples**
 
 | Code                                                                                                   | Description                                                                                     | Image |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|-------|
@@ -36,13 +34,13 @@ Initializes a new instance of the `PowerPointBuilder` class. One of the paramete
 
 ---
 
-## AddSlide
+# AddSlide
 
-### Summary
+**Summary**
 
 Adds a slide to the PowerPoint presentation. This method allows you to configure the slide using a `SlideBuilder`, apply a layout using a `TemplateLayoutBuilder`, or use an existing OpenXML `Slide`.
 
-### Parameters
+**Parameters**
 
 | Name         | Type                          | Description                                                                                     |
 |--------------|-------------------------------|-------------------------------------------------------------------------------------------------|
@@ -50,7 +48,7 @@ Adds a slide to the PowerPoint presentation. This method allows you to configure
 | layout       | `TemplateLayoutBuilder?`      | An optional layout to apply to the slide using a `TemplateLayoutBuilder`.                      |
 | slide        | `Slide?`                      | An optional existing OpenXML `Slide` to use for the slide.                                     |
 
-### Code Examples
+**Code Examples**
 
 | Code                                                                                                   | Description                                                                                     | Image |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|-------|
@@ -60,20 +58,20 @@ Adds a slide to the PowerPoint presentation. This method allows you to configure
 
 ---
 
-## Build
+# Build
 
-### Summary
+**Summary**
 
 Builds the PowerPoint presentation and writes it to the specified file or stream. This method finalizes the presentation and saves it to the provided destination.
 
-### Parameters
+**Parameters**
 
 This method does not take any parameters.
 
 ---
 
 
-### Full working code Example
+# Full working code Example
 
 Create a simple PowerPoint with a predefined template.
 
