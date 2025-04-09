@@ -40,6 +40,8 @@ Initializes a new instance of the `PowerPointBuilder` class. One of the paramete
 
 Adds a slide to the PowerPoint presentation. This method allows you to configure the slide using a `SlideBuilder`, apply a layout using a `TemplateLayoutBuilder`, or use an existing OpenXML `Slide`.
 
+[See SlideBuilder documentation](https://github.com/Prog-Party/powerpoint-builder/wiki/SlideBuilder-Class)
+
 **Parameters**
 
 | Name         | Type                          | Description                                                                                     |
